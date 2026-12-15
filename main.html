@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Level Gaming</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080b16;
+    color: white;
+}
+
+header {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #101629;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #00f5ff;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #00f5ff;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    background: radial-gradient(circle at right, #193a64, #080b16 65%);
+}
+
+.content {
+    max-width: 550px;
+}
+
+.content h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.content h1 span {
+    color: #00f5ff;
+}
+
+.content p {
+    color: #b7c2d5;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.play-btn {
+    border: none;
+    padding: 15px 35px;
+    background: #00f5ff;
+    color: #080b16;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.play-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.hero-icon {
+    font-size: 180px;
+    animation: bounce 3s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-20px); }
+}
+
+.games {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.games h2 {
+    color: #00f5ff;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.game {
+    padding: 30px;
+    background: #141e32;
+    border-radius: 15px;
+    border: 1px solid #263b59;
+    transition: 0.3s;
+}
+
+.game:hover {
+    transform: translateY(-10px);
+    border-color: #00f5ff;
+}
+
+.game .emoji {
+    font-size: 65px;
+}
+
+.game h3 {
+    margin: 15px 0;
+}
+
+.game p {
+    color: #aab5c8;
+    margin-bottom: 20px;
+}
+
+.game button {
+    padding: 10px 25px;
+    background: #00f5ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    background: #101629;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content h1 {
+        font-size: 38px;
+    }
+
+    .hero-icon {
+        font-size: 110px;
+        margin-top: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎮 NEXT LEVEL</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="content">
+        <h1>LEVEL UP YOUR <span>GAME!</span></h1>
+
+        <p>
+            Welcome to Next Level Gaming.
+            Discover exciting games, challenge yourself
+            and enjoy the ultimate gaming experience!
+        </p>
+
+        <button class="play-btn" onclick="showMessage()">
+            START PLAYING 🚀
+        </button>
+    </div>
+
+    <div class="hero-icon">🎮</div>
+</section>
+
+<section class="games" id="games">
+    <h2>🔥 FEATURED GAMES</h2>
+
+    <div class="game-list">
+
+        <div class="game">
+            <div class="emoji">🏎️</div>
+            <h3>Speed Racing</h3>
+            <p>Race against time and win!</p>
+            <button onclick="playGame('Speed Racing')">PLAY</button>
+        </div>
+
+        <div class="game">
+            <div class="emoji">⚔️</div>
+            <h3>War Battle</h3>
+            <p>Become the ultimate champion!</p>
+            <button onclick="playGame('War Battle')">PLAY</button>
+        </div>
+
+        <div class="game">
+            <div class="emoji">🧩</div>
+            <h3>Brain Puzzle</h3>
+            <p>Challenge your brain!</p>
+            <button onclick="playGame('Brain Puzzle')">PLAY</button>
+        </div>
+
+    </div>
+</section>
+
+<footer id="about">
+    <p>© 2026 NEXT LEVEL GAMING | All Rights Reserved</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Welcome to Next Level Gaming!");
+}
+
+function playGame(name) {
+    alert(name + " is coming soon!");
+}
+</script>
+
+</body>
+</html>
